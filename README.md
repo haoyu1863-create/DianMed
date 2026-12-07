@@ -1,2 +1,2 @@
-# -DianMed
+# DianMed
 Classical Medicine Translation
