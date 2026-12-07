@@ -1,0 +1,10 @@
+TCM-Hy-MT2-1.8B-Q4_K_M
+
+Base model: Tencent Hy-MT2-1.8B, Apache License 2.0.
+Upstream: https://huggingface.co/tencent/Hy-MT2-1.8B
+Revision: 9a341cd1b679d3efd23b46e847b01745a71ed792
+
+Modified weights: full-parameter TCM translation fine-tuning followed by focused SFT, checkpoint 200.
+Original model.safetensors SHA-256: 73336671540a314e1c2258010eb2a057c411b88da879893116332aa52f95a773
+Converted to GGUF and quantized to Q4_K_M with llama.cpp b13043 (6606b17dd).
+The GGUF end-of-generation token was set to 120020, the EOS specified by the checkpoint's generation_config.json.

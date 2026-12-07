@@ -1,0 +1,9 @@
+DianMed / 典医译
+Copyright 2026 DianMed contributors
+
+Model derived from Tencent Hy-MT2-1.8B (Copyright (C) 2026 Tencent),
+licensed under the Apache License, Version 2.0. See licenses/Tencent-Hy-MT2.txt.
+
+The Windows distribution includes llama.cpp and LLVM OpenMP runtime components.
+The Android distribution links llama.cpp. See the upstream license(s) in each
+distribution.

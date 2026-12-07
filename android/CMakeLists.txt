@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.22)
+project(qihuang LANGUAGES C CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_TOOLS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_SERVER OFF CACHE BOOL "" FORCE)
+set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
+set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
+set(GGML_BACKEND_DL OFF CACHE BOOL "" FORCE)
+set(GGML_CPU_ARM_ARCH "armv8-a" CACHE STRING "" FORCE)
+add_subdirectory("${LLAMA_SOURCE}" llama EXCLUDE_FROM_ALL)
+
+add_library(qihuang SHARED translator.cpp)
+target_link_libraries(qihuang PRIVATE llama log)
+target_link_options(qihuang PRIVATE "-Wl,-z,max-page-size=16384")
