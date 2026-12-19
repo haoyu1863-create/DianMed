@@ -27,3 +27,6 @@ Windows 已通过简体和繁体的离线推理试用，安卓 APK 已通过构�
 构建方法见 [BUILD.md](BUILD.md)。DianMed 软件源码采用 [Apache License 2.0](LICENSE)。模型沿用腾讯的 [Apache 2.0 许可证](licenses/Tencent-Hy-MT2.txt)。第三方组件见 [NOTICE](NOTICE)。
 
 发布包包含软件与量化权重。训练语料、原始电子书、参考译文与 Android 签名密钥保存在本地。
+
+
+上海科技大学本科生 和codex合作的课程项目 算力有限 原本希望在未来可以加大训练规模 但ai进化快的让我眩晕瘫坐 我觉得这种模型微调领域很快就会被大模型核弹炸平了 
