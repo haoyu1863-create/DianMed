@@ -1,0 +1,22 @@
+{
+  "seed": 20261117,
+  "task": "exclude_bencao",
+  "steps": 2105,
+  "counts": {
+    "term": 15279,
+    "classical_passage": 1557
+  },
+  "unique": 16836,
+  "excluded": "bencao",
+  "weight": {
+    "term": 0.5509522874533673,
+    "classical_passage": 5.40655105973025
+  },
+  "batch_digest": "8ec5f6916394940ffe8f19b7b5534e10f380777e991c53f55a390afae8415ff6",
+  "manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "plan_version": 1,
+  "runner": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55",
+  "lr": 1e-05,
+  "warmup": 100,
+  "test_used": false
+}

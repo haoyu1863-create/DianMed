@@ -1,0 +1,36 @@
+{
+  "seed": 20261117,
+  "task": "exclude_neijing",
+  "steps": 3130,
+  "counts": {
+    "term": 15279,
+    "classical_passage": 9756
+  },
+  "unique": 25035,
+  "excluded": "neijing",
+  "weight": {
+    "term": 0.8192617317887296,
+    "classical_passage": 1.2830565805658056
+  },
+  "batch_digest": "bed210ca37de77fbb19be4852501808d452cd9a29a8e7f04545da0d3eb769619",
+  "manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "plan_version": 1,
+  "runner": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55",
+  "lr": 1e-05,
+  "warmup": 100,
+  "test_used": false,
+  "task_objective": {
+    "term": 0.5,
+    "classical_passage": 0.5
+  },
+  "task_weights": {
+    "term": 0.8192617317887296,
+    "classical_passage": 1.2830565805658056
+  },
+  "base_revision": "9a341cd1b679d3efd23b46e847b01745a71ed792",
+  "torch_version": "2.13.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "runner_sha256": "5ad60ebd539987922a5832f4c108080ee8eeb1820fceb77bbe9487b6dfb2ab55",
+  "kernel_sha256": "930a68a2956f18116ecb1ad9ccc50eaa06fd167bc392447b86876a36ad78c7d8",
+  "fingerprint": "acc6667da60f97c06aecdd3de42f0d108788e28170e7e8f94d3b904f60d20580"
+}

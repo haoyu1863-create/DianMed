@@ -1,0 +1,21 @@
+{
+  "seed": 20261216,
+  "task": "budget",
+  "steps": 3280,
+  "counts": {
+    "classical_passage": 26238
+  },
+  "unique": 10959,
+  "excluded": null,
+  "weight": {
+    "classical_passage": 1.0,
+    "term": 0.0
+  },
+  "batch_digest": "fe0eaf1215a31ef6c355870b09b7d14500a068ca9789c66baf9d84c3166d0755",
+  "manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "plan_version": 1,
+  "runner": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55",
+  "lr": 1e-05,
+  "warmup": 100,
+  "test_used": false
+}

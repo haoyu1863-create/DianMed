@@ -1,0 +1,229 @@
+{
+  "steps": 3280,
+  "weight_sha256": "29913f2e1cb0a2d808f664d58084bf033b063533153a69055f2a770b273acf28",
+  "count": 26238,
+  "prediction_sha256": "0386b079259b4811ee07367c579a22305e022bcc67fd4b5ec129ba8ba20a9e33",
+  "validation": {
+    "term": {
+      "n": 32,
+      "caps": 0,
+      "empty": 0,
+      "severe_repetition_risks": 0,
+      "BLEU": {
+        "score": 1.890890334128135,
+        "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+      },
+      "chrF++": {
+        "score": 21.75174726003815,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+      },
+      "TER": {
+        "score": 110.68702290076335,
+        "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+      }
+    },
+    "classical_passage": {
+      "n": 300,
+      "caps": 2,
+      "empty": 0,
+      "severe_repetition_risks": 1,
+      "BLEU": {
+        "score": 33.61627270851492,
+        "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+      },
+      "chrF++": {
+        "score": 55.63900636553859,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+      },
+      "TER": {
+        "score": 72.1047252142464,
+        "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+      }
+    },
+    "by_classical_source": {
+      "bencao_ii": {
+        "n": 15,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 37.58727546885777,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 56.16932240424306,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 56.093979441997064,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "bencao_iii": {
+        "n": 35,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 48.16641575740004,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 66.2939373563186,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 47.293951185001774,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "bencao_iv": {
+        "n": 35,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 44.72985955153071,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 65.90160180398526,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 48.914956011730204,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "bencao_ix": {
+        "n": 34,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 29.96527193083859,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 53.843068434681385,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 62.38881829733164,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "bencao_v": {
+        "n": 35,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 46.765779564961825,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 64.77098272169806,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 44.68384074941452,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "bencao_viii": {
+        "n": 34,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 37.76319860433784,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 60.07012914782016,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 56.64049163537044,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "nanjing": {
+        "n": 8,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 31.855412932914085,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 51.15979273670695,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 73.58490566037736,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "neijing_lingshu": {
+        "n": 34,
+        "caps": 0,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 18.073818758049764,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 41.68205877764739,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 87.838400666389,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "neijing_suwen": {
+        "n": 35,
+        "caps": 1,
+        "empty": 0,
+        "severe_repetition_risks": 0,
+        "BLEU": {
+          "score": 10.394227524856626,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 38.2880702352515,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 120.65045784654247,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      },
+      "shanghan": {
+        "n": 35,
+        "caps": 1,
+        "empty": 0,
+        "severe_repetition_risks": 1,
+        "BLEU": {
+          "score": 34.86156382054756,
+          "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+        },
+        "chrF++": {
+          "score": 59.55246558186721,
+          "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0"
+        },
+        "TER": {
+          "score": 97.678916827853,
+          "signature": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+        }
+      }
+    },
+    "classical_source_macro_chrF": 55.77314292002196
+  },
+  "excluded": null,
+  "seconds": 3686.5314252106473
+}

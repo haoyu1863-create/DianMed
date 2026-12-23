@@ -1,0 +1,28 @@
+{
+  "passage_10": {
+    "repeat_same": 300,
+    "n": {
+      "A": 300,
+      "original": 225,
+      "strict": 225,
+      "flexible": 225,
+      "original_placebo": 225,
+      "strict_placebo": 225,
+      "flexible_placebo": 225,
+      "repeat": 300
+    }
+  },
+  "base": {
+    "repeat_same": 300,
+    "n": {
+      "A": 300,
+      "original": 225,
+      "strict": 225,
+      "flexible": 225,
+      "original_placebo": 225,
+      "strict_placebo": 225,
+      "flexible_placebo": 225,
+      "repeat": 300
+    }
+  }
+}

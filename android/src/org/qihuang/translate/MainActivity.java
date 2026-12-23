@@ -29,9 +29,9 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public final class MainActivity extends Activity {
-    private static final int GREEN = 0xff175f4d;
-    private static final int INK = 0xff1c2f2b;
-    private static final int PAPER = 0xfff5f7f4;
+    private static final int BLUE = 0xff245991;
+    private static final int INK = 0xff193655;
+    private static final int PAPER = 0xffeaf0f6;
     private static final int IMPORT = 10;
     private static final String MODEL = "TCM-Hy-MT2-1.8B-Q4_K_M.gguf";
     private static final String BEGIN = "<｜hy_begin▁of▁sentence｜><｜hy_User｜>";
@@ -45,7 +45,7 @@ public final class MainActivity extends Activity {
     private EditText source;
     private TextView output;
     private TextView status;
-    private Button run;
+    private Button run, paste, example, copy;
     private Button stop;
     private Button importModel;
     private File model;
@@ -77,26 +77,47 @@ public final class MainActivity extends Activity {
         });
         LinearLayout content = new LinearLayout(this);
         content.setOrientation(LinearLayout.VERTICAL);
-        content.setPadding(dp(20), dp(17), dp(20), dp(26));
+        content.setPadding(dp(16), 0, dp(16), dp(26));
         scroll.addView(content);
         setContentView(scroll);
 
-        TextView title = label("典医译 / DianMed", 30, INK);
+        LinearLayout top = new LinearLayout(this);
+        top.setGravity(Gravity.CENTER_VERTICAL);
+        TextView mark = label("典", 21, Color.WHITE);
+        mark.setGravity(Gravity.CENTER);
+        mark.setBackgroundColor(BLUE);
+        mark.setTypeface(Typeface.SERIF, Typeface.BOLD);
+        LinearLayout.LayoutParams bookmark = new LinearLayout.LayoutParams(dp(38), dp(62));
+        bookmark.setMargins(0,0,dp(10),dp(12));
+        top.addView(mark, bookmark);
+        TextView title = label("典医译  DianMed", 20, INK);
         title.setTypeface(title.getTypeface(), Typeface.BOLD);
-        content.addView(title);
-        content.addView(label("中医古籍 · 中文 → 英文 · 离线", 15, GREEN));
-
-        Button paste = button("粘贴");
-        content.addView(heading("中文原文", paste, 14));
+        top.addView(title,new LinearLayout.LayoutParams(0,-2,1));
+        importModel = button("导入模型");
+        top.addView(importModel);
+        content.addView(top);
+        content.addView(label("中医古籍英译    本机离线运行", 14, BLUE));
+        paste = button("粘贴");
+        example = button("试读《素问》");
+        LinearLayout inputHead = heading("古籍原文", paste, 12);
+        inputHead.addView(example,1);
+        content.addView(inputHead);
         source = new EditText(this);
-        source.setTextSize(17);
+        source.setTextSize(19);
         source.setGravity(Gravity.TOP | Gravity.START);
         source.setMinHeight(dp(136));
-        source.setHint("粘贴古籍原文，每段最多 1,500 字符");
+        source.setHint("在此输入或粘贴古籍原文");
         source.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE);
         source.setId(1001);
         surface(source);
         content.addView(source, new LinearLayout.LayoutParams(-1, -2));
+        TextView count=label("0 / 1,500", 13, BLUE);
+        count.setGravity(Gravity.END);
+        count.setPadding(0,dp(5),0,0);
+        content.addView(count);
+        example.setOnClickListener(v -> {
+            if (source.length()==0) source.setText("阴平阳秘，精神乃治。阴阳离决，精气乃绝。");
+        });
         paste.setOnClickListener(view -> {
             ClipboardManager clipboard = getSystemService(ClipboardManager.class);
             ClipData entry = clipboard.getPrimaryClip();
@@ -107,34 +128,49 @@ public final class MainActivity extends Activity {
         });
 
         run = button("翻译");
-        run.setBackgroundTintList(android.content.res.ColorStateList.valueOf(GREEN));
+        run.setBackgroundTintList(android.content.res.ColorStateList.valueOf(BLUE));
         run.setTextColor(Color.WHITE);
         stop = button("停止");
         stop.setEnabled(false);
-        importModel = button("导入模型");
         LinearLayout controls = new LinearLayout(this);
         controls.setGravity(Gravity.CENTER_VERTICAL);
         controls.setPadding(0, dp(9), 0, 0);
         controls.addView(run, new LinearLayout.LayoutParams(0, -2, 1));
         controls.addView(stop, new LinearLayout.LayoutParams(-2, -2));
-        controls.addView(importModel, new LinearLayout.LayoutParams(-2, -2));
+
         content.addView(controls);
-        status = label(model.isFile() ? "模型已导入。" : "首次使用，请导入配套的 GGUF 模型。", 14, GREEN);
+        status = label(model.isFile() ? "模型已导入。" : "首次使用，请导入配套的 GGUF 模型。", 14, BLUE);
         status.setAccessibilityLiveRegion(android.view.View.ACCESSIBILITY_LIVE_REGION_POLITE);
         content.addView(status);
 
-        Button copy = button("复制");
+        copy = button("复制译文");
         content.addView(heading("英文译文", copy, 9));
         output = label("", 17, INK);
+        output.setTypeface(Typeface.SERIF);
+        output.setHint("翻译完成后，长按可选取英文段落");
         output.setTextIsSelectable(true);
         output.setFreezesText(true);
         output.setId(1002);
         output.setMinHeight(dp(136));
         surface(output);
         content.addView(output, new LinearLayout.LayoutParams(-1, -2));
+        copy.setEnabled(false);
+        source.addTextChangedListener(new android.text.TextWatcher(){
+            public void beforeTextChanged(CharSequence x,int start,int length,int after){}
+            public void onTextChanged(CharSequence x,int start,int before,int length){}
+            public void afterTextChanged(android.text.Editable x){
+                int n=x.toString().trim().length();
+                count.setText(n+" / 1,500");
+                count.setTextColor(n>1500 ? 0xffa2272d : BLUE);
+                example.setVisibility(x.length()==0 ? android.view.View.VISIBLE : android.view.View.GONE);
+                if (source.hasFocus() || output.length()>0) output.setText("");
+                copy.setEnabled(false);
+            }
+        });
         copy.setOnClickListener(view -> {
             if (output.length() == 0) return;
             getSystemService(ClipboardManager.class).setPrimaryClip(ClipData.newPlainText("英文译文", output.getText()));
+            status.setText("译文已复制");
         });
 
         importModel.setOnClickListener(view -> {
@@ -149,6 +185,11 @@ public final class MainActivity extends Activity {
             stop.setEnabled(false);
             status.setText("正在停止…");
         });
+    }
+
+    @Override protected void onRestoreInstanceState(Bundle state) {
+        super.onRestoreInstanceState(state);
+        copy.setEnabled(output.length()>0);
     }
 
     private int dp(int value) {
@@ -167,14 +208,25 @@ public final class MainActivity extends Activity {
         Button button = new Button(this);
         button.setText(caption);
         button.setAllCaps(false);
+        button.setTextSize(14);
+        button.setMinWidth(dp(48));
+        button.setMinimumWidth(dp(48));
+        button.setPadding(dp(10),0,dp(10),0);
+        button.setElevation(0);
+        button.setStateListAnimator(null);
+        button.setTextColor(new android.content.res.ColorStateList(new int[][]{new int[]{-android.R.attr.state_enabled},new int[]{}},new int[]{0xff617084,BLUE}));
+        button.setBackgroundTintList(android.content.res.ColorStateList.valueOf(0xffdce8f6));
         return button;
     }
 
     private void surface(TextView view) {
         GradientDrawable background = new GradientDrawable();
         background.setColor(Color.WHITE);
-        background.setCornerRadius(dp(12));
-        background.setStroke(dp(1), 0xffd5dfd8);
+        background.setCornerRadius(dp(6));
+        background.setStroke(dp(1), 0xffc4d3e2);
+        view.setHintTextColor(0xff586e83);
+        view.setLineSpacing(dp(4),1.12f);
+        view.setOnFocusChangeListener((v,focused) -> background.setStroke(dp(focused?2:1), focused?BLUE:0xffc4d3e2));
         view.setBackground(background);
         view.setPadding(dp(14), dp(13), dp(14), dp(13));
     }
@@ -189,6 +241,10 @@ public final class MainActivity extends Activity {
     }
 
     private void busy(boolean value, boolean canStop) {
+        source.setEnabled(!value);
+        paste.setEnabled(!value);
+        example.setEnabled(!value);
+        run.setAlpha(value ? 0.6f : 1f);
         run.setEnabled(!value);
         importModel.setEnabled(!value);
         stop.setEnabled(value && canStop);
@@ -233,6 +289,7 @@ public final class MainActivity extends Activity {
         cancellation = requestedStop;
         busy(true, true);
         output.setText("");
+        copy.setEnabled(false);
         status.setText("正在本机翻译…");
         byte[] prompt = (BEGIN + instruction + "\n\n" + text + ASSISTANT).getBytes(StandardCharsets.UTF_8);
         worker.execute(() -> {
@@ -255,6 +312,7 @@ public final class MainActivity extends Activity {
             runOnUiThread(() -> {
                 if (isDestroyed()) return;
                 output.setText(finalText);
+                copy.setEnabled(output.length()>0);
                 status.setText(finalStatus);
                 cancellation = null;
                 busy(false, false);

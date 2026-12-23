@@ -1,0 +1,18 @@
+{
+ "train_sha256": "5704845c65228ff6efab4ca18ea973d2079c7804fe021293bd803fadbe8d61f9",
+ "input_manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+ "dictionary_size": 7403,
+ "panel_sha256": "ee7c2374cd7e1f4f2de382a35937490ab0a0b7cf4ad76e3a8c704b9b271e370d",
+ "glossary_sha256": "873878e1057c474857286ad71265d90706df0df9b845ae47592e264b9e45c416",
+ "spans_sha256": "d4172738a22e748edd9038b86d9c391a4b65a8685bca7b9c01198106e9b7c5d1",
+ "passages_with_hits": 225,
+ "pairs": 644,
+ "concepts": 331,
+ "prompted": 606,
+ "exposure": {
+  "term_0_passage_0": 69,
+  "term_0_passage_1": 373,
+  "term_1_passage_0": 23,
+  "term_1_passage_1": 179
+ }
+}

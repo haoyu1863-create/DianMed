@@ -1,0 +1,17 @@
+{
+  "checkpoint": {
+    "script": "b2a37b35982345247c4dde3310018834e8143af85185bd03c991986c23afc7f2",
+    "model": "779a8d66c00cdf8540628762d10ce9b21164fe7a07ad12c81c801b3bf69d0d86",
+    "plan": "4d33a8dc55660c2d4971d1d1e57fdde575c1d119bd89ded424f5ad4a844385d1",
+    "torch": "2.13.0+cu132"
+  },
+  "script": "206f787b475898dbd128a79598dc7969e39e2af41a679ea510d7f57563979855",
+  "prompts": "8fe8532769de289953e287228079e96ffc6dc957a5380769d0868c93a2d2774e",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.05
+  },
+  "batch_size": 1,
+  "cap": 2304
+}

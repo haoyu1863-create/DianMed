@@ -1,0 +1,10 @@
+{
+  "hashes": {
+    "quick_train.py": "3af0eb06ab2e3a822fa91464ca1351f0e6ef42efbf6f01f1ef6c514af96c3131",
+    "ter_pool.py": "3cebba35d868c681f420650e683d05eac9ea6790aa28bdf49bdec819f75f7e7c",
+    "full.py": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55"
+  },
+  "ter_workers": 8,
+  "zero_weight": "omit zero terms only, preserve original denominator, one zero backward on all-zero steps",
+  "mean_CE": "only on fully evaluated batches; otherwise evaluated_mean_CE for computed examples only"
+}

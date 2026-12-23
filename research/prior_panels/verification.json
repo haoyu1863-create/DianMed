@@ -1,0 +1,23 @@
+{
+  "prediction_sha256": {
+    "base": "f11b02fd1b6195a3768d079d49a21d594938d11b633d2deba8dd984dd5cd14c7",
+    "fullft": "7ae716e920f410b16496fbca31ef27f4e0e04f91adbad8e360f4ee408aa26756",
+    "focused": "9399bfc160bed0534ed7587455ac8c62af15cd99058beaf52d40f974f57d33d4"
+  },
+  "seed": 20261207,
+  "draws": 3000,
+  "version": "2.6.0",
+  "training_counts": {
+    "bencao_viii": 1804,
+    "bencao_v": 1987,
+    "neijing_suwen": 554,
+    "bencao_ix": 2316,
+    "bencao_iv": 1861,
+    "bencao_iii": 1317,
+    "neijing_lingshu": 649,
+    "bencao_ii": 117,
+    "nanjing": 61,
+    "shanghan": 293
+  },
+  "score_checks": 99
+}

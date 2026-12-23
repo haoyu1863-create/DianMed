@@ -1,0 +1,45 @@
+{
+  "target_steps": 400,
+  "schedule_horizon": 3280,
+  "seed": 20261117,
+  "examples_per_arm": 3200,
+  "examples_by_task": {
+    "classical_passage": 1350,
+    "term": 1850
+  },
+  "longest_example_in_plan": 4779,
+  "initial_weight_sha256": "29e9117a44c79f81857613601968ff482d8a23c2d6736a1710bba9e5ca4762e5",
+  "input_manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "validation": {
+    "classical_passage": 300,
+    "term": 32
+  },
+  "arm_percent_passage": {
+    "100": {
+      "per_example_weights": {
+        "term": 0.0,
+        "classical_passage": 2.3941965507801806
+      },
+      "nominal_window_passage_fraction": 1.0
+    }
+  },
+  "test_used": false,
+  "order_seed": 20261217,
+  "order_hash": "ef704f27d56dfa64c01b01736d29370f82b29f7f979caa0f1c5147feadc9ec58",
+  "script": "2620d817f5fbb72c18f5f9d61f07b53f06d469d76599a89aca827438871dbf98",
+  "checkpoint_above": 512,
+  "task_objective": {
+    "term": 0.0,
+    "classical_passage": 1.0
+  },
+  "task_weights": {
+    "term": 0.0,
+    "classical_passage": 2.3941965507801806
+  },
+  "base_revision": "9a341cd1b679d3efd23b46e847b01745a71ed792",
+  "torch_version": "2.13.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "runner_sha256": "5ad60ebd539987922a5832f4c108080ee8eeb1820fceb77bbe9487b6dfb2ab55",
+  "kernel_sha256": "930a68a2956f18116ecb1ad9ccc50eaa06fd167bc392447b86876a36ad78c7d8",
+  "fingerprint": "93d5c4ef16ae1a52e80070a3fe51692895a28d69e8a572ff4a6421de5891c568"
+}

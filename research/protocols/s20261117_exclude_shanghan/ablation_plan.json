@@ -1,0 +1,22 @@
+{
+  "seed": 20261117,
+  "task": "exclude_shanghan",
+  "steps": 3244,
+  "counts": {
+    "term": 15279,
+    "classical_passage": 10666
+  },
+  "unique": 25945,
+  "excluded": "shanghan",
+  "weight": {
+    "term": 0.8490411676156816,
+    "classical_passage": 1.2162478904931557
+  },
+  "batch_digest": "0a040fd15a0d132cf5f545b3da2be82f12e8d21719f2a773e8be35dba754dec1",
+  "manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "plan_version": 1,
+  "runner": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55",
+  "lr": 1e-05,
+  "warmup": 100,
+  "test_used": false
+}

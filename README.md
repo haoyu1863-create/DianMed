@@ -4,9 +4,15 @@ Classical Medicine Translation
 
 典医译是一款中医古籍离线英译软件。Windows 和 Android 共用同一份经过领域微调的 Hy-MT2-1.8B 模型。导入模型后，粘贴中文原文，点击「翻译」，即可复制英文译文。
 
+![Windows 对读界面预览](windows/preview.png)
+
+预览版支持《素问》例句试译、实时字数提示和编辑后清除旧译文。Windows 可按 Ctrl + Enter 翻译。截图由 v0.1.1 的 GGUF 模型生成，例句译法未经人工审校。稳定版下载和研究版分开提供。
+
+[研究权重与实验代码](research/README.md) 包含两份 BF16 全参数检查点、训练配置和配对统计复核脚本。离线应用请使用下方 GGUF。
+
 ## 下载与安装
 
-从 [GitHub Releases](https://github.com/haoyu1863-create/-DianMed/releases/latest) 下载对应平台的软件和共用的模型。
+从 [GitHub Releases](https://github.com/haoyu1863-create/DianMed/releases/latest) 下载对应平台的软件和共用的模型。
 
 | 文件 | 用法 |
 | --- | --- |

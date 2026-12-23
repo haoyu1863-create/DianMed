@@ -1,0 +1,22 @@
+{
+  "seed": 20261217,
+  "task": "w50",
+  "steps": 3280,
+  "counts": {
+    "term": 15279,
+    "classical_passage": 10959
+  },
+  "unique": 26238,
+  "excluded": null,
+  "weight": {
+    "term": 0.8586294914588651,
+    "classical_passage": 1.1970982753900903
+  },
+  "batch_digest": "bae381a89084d844b7c160fec9fdafffb50d8927394f2ec1d885a62518f2db63",
+  "manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "plan_version": 1,
+  "runner": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55",
+  "lr": 1e-05,
+  "warmup": 100,
+  "test_used": false
+}

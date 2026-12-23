@@ -1,0 +1,22 @@
+{
+  "seed": 20261117,
+  "task": "exclude_nanjing",
+  "steps": 3273,
+  "counts": {
+    "term": 15279,
+    "classical_passage": 10898
+  },
+  "unique": 26177,
+  "excluded": "nanjing",
+  "weight": {
+    "term": 0.8566332875188166,
+    "classical_passage": 1.201000183519912
+  },
+  "batch_digest": "4af5269f6642d789a1c09204a78d06752a17ffa26bf4f80c26672d9dd0862e80",
+  "manifest": "5016f613cf28f95bea67a9c52f1cf7a5a2dd854c345047250f5fe5dc0c026445",
+  "plan_version": 1,
+  "runner": "d961b27f4ccd19ff1d48a83ce212084b382131f8c931dc56ab6f94bcce8cff55",
+  "lr": 1e-05,
+  "warmup": 100,
+  "test_used": false
+}
